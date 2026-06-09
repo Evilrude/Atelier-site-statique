@@ -1,0 +1,205 @@
+[
+  {
+    "objectID": "presentation/presentation.html#les-ateliers-et-services-datalabs",
+    "href": "presentation/presentation.html#les-ateliers-et-services-datalabs",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Les ateliers et services Datalabs",
+    "text": "Les ateliers et services Datalabs\n\nOANEZ\nBreton, aussi Datalabs à Brest et Lorient-Vannes Adresse générique IR* Huma-Num et Progedo Uniquement ALL-SHS\n\n\n\n\nAccompagnement\n\nPermanences ou rendez-vous\nALL-SHS\nBretagne\n\nOrientation\n\nDPO, ARDoISE, URFIST, SCD, etc.\nMSHB :\n\nplateformes HN (relais Huma-Num)\nPUD-B (relais Progedo)\nPACIHM\n\n\nFormation\n\nCycle d’ateliers\nFormations à la demande"
+  },
+  {
+    "objectID": "presentation/presentation.html#latelier-de-la-donnée-ardoise",
+    "href": "presentation/presentation.html#latelier-de-la-donnée-ardoise",
+    "title": "Créer un site statique avec Quarto",
+    "section": "L’atelier de la donnée ARDoISE",
+    "text": "L’atelier de la donnée ARDoISE\n\nPas que PGD et dépôt de données, mais les deux pans majeurs\n\n\n\n\nRéseau d’appui à la recherche\n\nRennais\nSTM et ALL-SHS\n\nScience ouverte\n\nPGD\nDépôt de données (hors Nakala)\nOuverture des codes sources et logiciels\n\nAccompagnement et orientation\nFormations doctorales\nAtelier de la donnée"
+  },
+  {
+    "objectID": "presentation/presentation.html#sommaire-de-la-formation",
+    "href": "presentation/presentation.html#sommaire-de-la-formation",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Sommaire de la formation",
+    "text": "Sommaire de la formation\n\n\nQue va-t-on produire exactement ? La base d’un site (Une page, un post, un menu) qu’ils pourront personnaliser en solo ensuite\nQuelles limites ?\nQuelles poursuites ?\n\n\n\nFondamentaux\nCréation pas à pas\n\nFondations du site\nCréation d’une page\nDéploiement et actualisation du site"
+  },
+  {
+    "objectID": "presentation/presentation.html#les-sites-web",
+    "href": "presentation/presentation.html#les-sites-web",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Les sites web",
+    "text": "Les sites web\n\nKILIAN\n\nUn site web est un fichier ou un ensemble de fichiers qui interagissent ensemble, qui sont dans un espace défini, et connecté au web (un réseau de pages reliées entre elles et accessibles avec internet)\n\n\nFichiers de différents formats (principalement html) ;\nHébergement particulier (sécurité, ouverture, etc.) ;\nEspace identifié via une adresse URL (Uniform Resource Locator) ;\nRendu assuré par le navigateur."
+  },
+  {
+    "objectID": "presentation/presentation.html#formats-de-fichiers",
+    "href": "presentation/presentation.html#formats-de-fichiers",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Formats de fichiers",
+    "text": "Formats de fichiers\nIl en existe plusieurs, mais il est seulement important de connaître la fonction de 4 d’entre eux :\n\n\n.html : contenu du site web\n\n\n.md (markdown) : utilisé pour écrire le contenu (sera transformé en html)\nVous allez utiliser du quarto markdown, dont l’extension est .qmd\n\n\n.yml (yaml) : métadonnées du markdown + fichiers de configuration\n\n\n.css : mise en forme du contenu (feuilles de style)"
+  },
+  {
+    "objectID": "presentation/presentation.html#chaîne-dapplication",
+    "href": "presentation/presentation.html#chaîne-dapplication",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Chaîne d’application",
+    "text": "Chaîne d’application\n\nInstaller RStudio et Git ;\nSe créer un compte sur une forge ;\nCréer une clé ssh et l’ajouter au compte sur la forge ;\nForker le template ;\nClôner son fork en local ;\nPersonnaliser le site en local, puis actualiser la version en ligne en utilisant git ;\nSéparer sa branche du template d’origine"
+  },
+  {
+    "objectID": "presentation/presentation.html#présentation-du-repo-et-de-son-arborescence",
+    "href": "presentation/presentation.html#présentation-du-repo-et-de-son-arborescence",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Présentation du repo et de son arborescence",
+    "text": "Présentation du repo et de son arborescence\n├───📁.quarto                # ❌Cache du projet \n│   └───📁project-cache\n├───📁posts                  # ✅ Dossier contenant les differents posts\n│   ├───📁post-with-code     # ✅ Contenu d'un posts\n│   └───📁welcome            # ✅ Contenu d'un posts\n├───📁presentation           # ❌ Fichier contenant le support de présentation de l'atelier \n│   ├───📁css\n│   └───📁images\n├───📁_site                  # ❌ Render des fichiers placé automatiquement ici (❌ Ne rien éditer directement dedans)\n├───🗒️_quarto.yml            # ✅ Fichier de configuration\n├───🗒️styles.css             # ✅ Personnalisation du site \n├───🗒️index.qmd              # ✅ Page d'accueil du site\n├───🗒️about.qmd              # ✅ Page supplémentaire\n└───🗒README.md              # ❌ Informations sur les autres fichiers du même répertoire"
+  },
+  {
+    "objectID": "presentation/presentation.html#interface-de-rstudio",
+    "href": "presentation/presentation.html#interface-de-rstudio",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Interface de RStudio",
+    "text": "Interface de RStudio\n\n\n4 espaces :\n\nEspace de travail principal : script en cours de rédaction\n\nConsole et terminal : messages d’erreurs\n\nEnvironnement interne : espace git\nFichiers, visualisations et packages"
+  },
+  {
+    "objectID": "presentation/presentation.html#créer-une-clé-ssh",
+    "href": "presentation/presentation.html#créer-une-clé-ssh",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Créer une clé ssh",
+    "text": "Créer une clé ssh\nvia Git Gui (1/5)\nAller sur “git Gui”, Help &gt; Show SSH Key\n\nCliquer sur “Generate Key”, choisissez votre passphrase et cliquer sur “OK”."
+  },
+  {
+    "objectID": "presentation/presentation.html#forker-le-template",
+    "href": "presentation/presentation.html#forker-le-template",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Forker le template",
+    "text": "Forker le template\n\n\n\nAller sur la page du template sur la forge :  https://gitlab.huma-num.fr/ardoise/atelier-site-statique\nCliquer sur “Fork” \n\n\n\n\nChanger le nom du projet\nChoisir un “namespace”\nCliquer sur “Fork project”"
+  },
+  {
+    "objectID": "presentation/presentation.html#partie-connexion-locale-distante-13",
+    "href": "presentation/presentation.html#partie-connexion-locale-distante-13",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Partie connexion locale-distante (1/3)",
+    "text": "Partie connexion locale-distante (1/3)\n⚠️cette partie la nécéssite d’avoir “FORK” le projet⚠️\nCréer un nouveau projet dans Rstudio : File &gt; New project &gt; Version Control &gt; Git et cliquer sur “Create Project”."
+  },
+  {
+    "objectID": "presentation/presentation.html#site-local",
+    "href": "presentation/presentation.html#site-local",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Site local",
+    "text": "Site local\n\n\nLe contenu du répertoire en ligne a été importé\n 3 éléments sont particulièrement importants :\n\n\n\nposts : contenu du site\n\nindex.qmd : page d’accueil\n\n_quarto.yml : fichier de configuration\n\n\n\nNous allons créer une nouvelle page pour notre site et revenir sur ces trois éléments au fur et à mesure."
+  },
+  {
+    "objectID": "presentation/presentation.html#markdown",
+    "href": "presentation/presentation.html#markdown",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Markdown",
+    "text": "Markdown\n\nOANEZ\nIl peut y avoir jusqu’à 5 niveaux de titres Citations avec &gt;\n\nLes fichiers .qmd sont écrits en markdown puis transformés en html. Vous allez donc écrire le contenu de votre site en markdown, la syntaxe de base est la suivante :\n\nNiveaux de titre : #\n# Titre de niveau 1\n## Titre de niveau 2\nLiens : [Texte du lien](lien)\nImages : ![Légende de l'image](lien de l'image)\nRetour à la ligne : double espace\nTableaux :\n\n\n| Nom première colonne  | Nom deuxième colonne | Nom troisième colonne |\n| :--------------- |:---------------:| -----:|\n| Valeur alignée à gauche  |   Valeur centrée|  Valeur alignée à droite |"
+  },
+  {
+    "objectID": "presentation/presentation.html#métadonnées-des-fichiers",
+    "href": "presentation/presentation.html#métadonnées-des-fichiers",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Métadonnées des fichiers",
+    "text": "Métadonnées des fichiers\n= informations à propos du fichier\n\nEn-tête YAML des fichiers Markdown\n\nEncadrée par ---\n\npropriété: valeur"
+  },
+  {
+    "objectID": "presentation/presentation.html#créer-une-nouvelle-page-pour-le-site",
+    "href": "presentation/presentation.html#créer-une-nouvelle-page-pour-le-site",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Créer une nouvelle page pour le site",
+    "text": "Créer une nouvelle page pour le site\n\nPar convention, on fait un dossier par page, qui prend le nom court de la page sans caractères spéciaux. On mettra dans ce dossier le fichier index.qmd qui correspondra à la page elle-même, ainsi que les autres fichiers utiles à la page. Par exemple les images qu’elle mobilisera.\n\nUne page correspond à un fichier .qmd qui sera converti en html par Quarto.\n Convention :\n\n\n\nUn dossier par page –&gt; /!\\ au nom\nPage = index.qmd\nUn dossier pour le contenu (ici “posts”)"
+  },
+  {
+    "objectID": "presentation/presentation.html#le-fichier-racine-index.qmd",
+    "href": "presentation/presentation.html#le-fichier-racine-index.qmd",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Le fichier racine index.qmd",
+    "text": "Le fichier racine index.qmd\n\nLa nouvelle page est déjà listée sur la page d’accueil : c’est grâce à la configuration de cette dernière\n\n\n\n\nPage d’accueil du dossier où il est situé\nlisting: permet d’afficher un ensemble de pages au sein de la page\n\nTester :\n\n\n\nchanger contents: posts en content: presentation\n\nchanger filter-ui: false en filter-ui: true\n\najouter du contenu au fichier\n\n\n\n\n\n\n\n\nDocumentation sur :\n- le listing de documents dans Quarto\n- le page-layout"
+  },
+  {
+    "objectID": "presentation/presentation.html#le-fichier-_quarto.yml",
+    "href": "presentation/presentation.html#le-fichier-_quarto.yml",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Le fichier _quarto.yml",
+    "text": "Le fichier _quarto.yml\n\n\nFichier de configuration :\n\n\n\nmétadonnées générales du site (website:),\nmenu (navbar:),\nchoix du thème (theme:).\n\n\n/!\\ aux indentations"
+  },
+  {
+    "objectID": "presentation/presentation.html#envoyer-les-modifications-sur-le-site-en-ligne",
+    "href": "presentation/presentation.html#envoyer-les-modifications-sur-le-site-en-ligne",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Envoyer les modifications sur le site en ligne",
+    "text": "Envoyer les modifications sur le site en ligne\n\n\nEnvoi des modifications locales à gitlab\nMettre le site en ligne (pipeline editor)\nPartie deploy/pages -&gt; paramètres par défaut (bien donner l’accès à tout le monde)\nRegarder si on peut bien accéder aux sites des autres\n\n\nEn utilisant l’interface de RStudio\n\n\n\nCliquer sur “Version controle”\nCliquer sur “Commit”\n\nSélectionner toutes les modifications à prendre en compte\nAjouter un commentaire présentant les modifications\nCliquer sur “Commit”\n\nCliquer sur “Push Branch”\n\nEntrer votre Pass Phrase et valider\n\nClose"
+  },
+  {
+    "objectID": "presentation/presentation.html#vérification-du-site-en-ligne",
+    "href": "presentation/presentation.html#vérification-du-site-en-ligne",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Vérification du site en ligne",
+    "text": "Vérification du site en ligne\n\nAller sur votre répertoire sur la forge\nRegarder si un commit est apparu dans l’historique"
+  },
+  {
+    "objectID": "presentation/presentation.html#séparer-sa-branche-du-template-dorigine",
+    "href": "presentation/presentation.html#séparer-sa-branche-du-template-dorigine",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Séparer sa branche du template d’origine",
+    "text": "Séparer sa branche du template d’origine\n\n\n\nAller sur la forge\nDans les paramètres du projet\nSettings &gt; General &gt; Advanced\n“Remove fork relationship”\nÉcrire le texte de confirmation -&gt; Confirm"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "mon premier site statique",
+    "section": "",
+    "text": "Post With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nMar 26, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nMar 23, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "CONTRIBUTING.html",
+    "href": "CONTRIBUTING.html",
+    "title": "Contribuer",
+    "section": "",
+    "text": "Lors de votre contribution à ce dépôt, veuillez d’abord discuter des modifications que vous souhaitez apporter via un problème (issue), un e-mail ou tout autre moyen avec les propriétaires de ce dépôt avant d’apporter des changements. Veuillez noter que nous avons un code de conduite, merci de le respecter dans toutes vos interactions avec le projet.\n\n\n\nAssurez-vous que toutes les dépendances d’installation ou de construction sont supprimées avant de pull.\nMettez à jour le fichier README.md avec les détails des modifications apportées à l’interface, y compris les nouvelles variables d’environnement, les ports exposés, les emplacements de fichiers utiles et les paramètres de conteneur.\nAugmentez les numéros de version dans les fichiers d’exemples et le README.md pour la nouvelle version que cette Pull Request représenterait. Le schéma de versionnage que nous utilisons est SemVer.\nVous pouvez fusionner la Pull Request une fois que vous avez l’approbation de deux autres développeurs, ou si vous n’avez pas la permission de le faire, vous pouvez demander au second réviseur de la fusionner pour vous.\n\n\n\n\n\n\nDans l’intérêt de favoriser un environnement ouvert et accueillant, nous, en tant que contributeurs et mainteneurs, nous engageons à rendre la participation à notre projet et à notre communauté une expérience sans harcèlement pour tous, sans distinction d’âge, de corpulence, de handicap, d’ethnicité, d’identité et d’expression de genre, de niveau d’expérience, de nationalité, d’apparence personnelle, de race, de religion ou d’identité et d’orientation sexuelle.\n\n\n\nDes exemples de comportements qui contribuent à créer un environnement positif incluent : - L’utilisation d’un langage accueillant et inclusif - Le respect des points de vue et expériences différents - L’acceptation gracieuse des critiques constructives - Se concentrer sur ce qui est le mieux pour la communauté - Faire preuve d’empathie envers les autres membres de la communauté\nDes exemples de comportements inacceptables incluent : - L’utilisation de langage ou d’images sexualisés et les avances ou attentions sexuelles non désirées - Le trolling, les insultes/commentaires dérogatoires et les attaques personnelles ou politiques - Le harcèlement en public ou en privé - La publication d’informations privées d’autrui, telles qu’une adresse physique ou électronique, sans permission explicite - Tout autre comportement pouvant raisonnablement être considéré comme inapproprié dans un cadre professionnel\n\n\n\nLes mainteneurs du projet sont responsables de clarifier les normes de comportement acceptable et sont tenus de prendre des mesures correctives appropriées et équitables en réponse à tout comportement inacceptable. Les mainteneurs du projet ont le droit et la responsabilité de supprimer, modifier ou rejeter les commentaires, commits, codes, modifications de wiki, problèmes et autres contributions qui ne sont pas conformes à ce Code de Conduite, ou de bannir temporairement ou définitivement tout contributeur pour d’autres comportements qu’ils jugent inappropriés, menaçants, offensants ou nuisibles.\n\n\n\nCe Code de Conduite s’applique à la fois dans les espaces du projet et dans les espaces publics lorsqu’une personne représente le projet ou sa communauté. Des exemples de représentation d’un projet ou d’une communauté incluent l’utilisation d’une adresse e-mail officielle du projet, la publication via un compte de réseaux sociaux officiel ou l’action en tant que représentant désigné lors d’un événement en ligne ou hors ligne. La représentation d’un projet peut être davantage définie et clarifiée par les mainteneurs du projet.\n\n\n\nLes cas de comportement abusif, harcelant ou autrement inacceptable peuvent être signalés en à l’équipe en contactant kilian.heutte@univ-rennes2.fr, damien.belveze@unniv-rennes.fr et Oanez oanez oanez.helary@univ-rennes2.fr. Toutes les plaintes feront l’objet d’un examen et d’une enquête et aboutiront à une réponse jugée nécessaire et appropriée aux circonstances. L’équipe du projet est tenue de maintenir la confidentialité concernant le rapporteur d’un incident. Des détails supplémentaires sur les politiques d’application spécifiques peuvent être publiés séparément. Les mainteneurs de projet qui ne suivent pas ou n’appliquent pas le Code de Conduite de bonne foi peuvent faire face à des conséquences temporaires ou permanentes déterminées par d’autres membres de la direction du projet.\n\n\n\n\n\nAccessibilité : puis-je obtenir l’outil et les matériaux sans restriction (licences, paywalls, restrictions institutionnelles) ?\nAuditabilité ou inspectabilité : puis-je voir ce qui s’est réellement passé (paramètres, valeurs par défaut, transformations, prétraitement) ? En d’autres termes, puis-je rendre visibles les décisions analytiques et conceptuelles ?\nRéexécutabilité : puis-je le réexécuter de bout en bout et obtenir les mêmes résultats (ou comprendre pourquoi ce n’est pas le cas) ?\nCompréhensibilité : puis-je le comprendre, l’adapter ou le critiquer sans être un spécialiste ?\n\n\n\n\nCe Code de Conduite est adapté du Contributor Covenant, version 1.4, disponible à http://contributor-covenant.org/version/1/4"
+  },
+  {
+    "objectID": "CONTRIBUTING.html#processus-de-pull-request",
+    "href": "CONTRIBUTING.html#processus-de-pull-request",
+    "title": "Contribuer",
+    "section": "",
+    "text": "Assurez-vous que toutes les dépendances d’installation ou de construction sont supprimées avant de pull.\nMettez à jour le fichier README.md avec les détails des modifications apportées à l’interface, y compris les nouvelles variables d’environnement, les ports exposés, les emplacements de fichiers utiles et les paramètres de conteneur.\nAugmentez les numéros de version dans les fichiers d’exemples et le README.md pour la nouvelle version que cette Pull Request représenterait. Le schéma de versionnage que nous utilisons est SemVer.\nVous pouvez fusionner la Pull Request une fois que vous avez l’approbation de deux autres développeurs, ou si vous n’avez pas la permission de le faire, vous pouvez demander au second réviseur de la fusionner pour vous."
+  },
+  {
+    "objectID": "CONTRIBUTING.html#code-de-conduite",
+    "href": "CONTRIBUTING.html#code-de-conduite",
+    "title": "Contribuer",
+    "section": "",
+    "text": "Dans l’intérêt de favoriser un environnement ouvert et accueillant, nous, en tant que contributeurs et mainteneurs, nous engageons à rendre la participation à notre projet et à notre communauté une expérience sans harcèlement pour tous, sans distinction d’âge, de corpulence, de handicap, d’ethnicité, d’identité et d’expression de genre, de niveau d’expérience, de nationalité, d’apparence personnelle, de race, de religion ou d’identité et d’orientation sexuelle.\n\n\n\nDes exemples de comportements qui contribuent à créer un environnement positif incluent : - L’utilisation d’un langage accueillant et inclusif - Le respect des points de vue et expériences différents - L’acceptation gracieuse des critiques constructives - Se concentrer sur ce qui est le mieux pour la communauté - Faire preuve d’empathie envers les autres membres de la communauté\nDes exemples de comportements inacceptables incluent : - L’utilisation de langage ou d’images sexualisés et les avances ou attentions sexuelles non désirées - Le trolling, les insultes/commentaires dérogatoires et les attaques personnelles ou politiques - Le harcèlement en public ou en privé - La publication d’informations privées d’autrui, telles qu’une adresse physique ou électronique, sans permission explicite - Tout autre comportement pouvant raisonnablement être considéré comme inapproprié dans un cadre professionnel\n\n\n\nLes mainteneurs du projet sont responsables de clarifier les normes de comportement acceptable et sont tenus de prendre des mesures correctives appropriées et équitables en réponse à tout comportement inacceptable. Les mainteneurs du projet ont le droit et la responsabilité de supprimer, modifier ou rejeter les commentaires, commits, codes, modifications de wiki, problèmes et autres contributions qui ne sont pas conformes à ce Code de Conduite, ou de bannir temporairement ou définitivement tout contributeur pour d’autres comportements qu’ils jugent inappropriés, menaçants, offensants ou nuisibles.\n\n\n\nCe Code de Conduite s’applique à la fois dans les espaces du projet et dans les espaces publics lorsqu’une personne représente le projet ou sa communauté. Des exemples de représentation d’un projet ou d’une communauté incluent l’utilisation d’une adresse e-mail officielle du projet, la publication via un compte de réseaux sociaux officiel ou l’action en tant que représentant désigné lors d’un événement en ligne ou hors ligne. La représentation d’un projet peut être davantage définie et clarifiée par les mainteneurs du projet.\n\n\n\nLes cas de comportement abusif, harcelant ou autrement inacceptable peuvent être signalés en à l’équipe en contactant kilian.heutte@univ-rennes2.fr, damien.belveze@unniv-rennes.fr et Oanez oanez oanez.helary@univ-rennes2.fr. Toutes les plaintes feront l’objet d’un examen et d’une enquête et aboutiront à une réponse jugée nécessaire et appropriée aux circonstances. L’équipe du projet est tenue de maintenir la confidentialité concernant le rapporteur d’un incident. Des détails supplémentaires sur les politiques d’application spécifiques peuvent être publiés séparément. Les mainteneurs de projet qui ne suivent pas ou n’appliquent pas le Code de Conduite de bonne foi peuvent faire face à des conséquences temporaires ou permanentes déterminées par d’autres membres de la direction du projet."
+  },
+  {
+    "objectID": "CONTRIBUTING.html#checklist-aarc",
+    "href": "CONTRIBUTING.html#checklist-aarc",
+    "title": "Contribuer",
+    "section": "",
+    "text": "Accessibilité : puis-je obtenir l’outil et les matériaux sans restriction (licences, paywalls, restrictions institutionnelles) ?\nAuditabilité ou inspectabilité : puis-je voir ce qui s’est réellement passé (paramètres, valeurs par défaut, transformations, prétraitement) ? En d’autres termes, puis-je rendre visibles les décisions analytiques et conceptuelles ?\nRéexécutabilité : puis-je le réexécuter de bout en bout et obtenir les mêmes résultats (ou comprendre pourquoi ce n’est pas le cas) ?\nCompréhensibilité : puis-je le comprendre, l’adapter ou le critiquer sans être un spécialiste ?"
+  },
+  {
+    "objectID": "CONTRIBUTING.html#attribution",
+    "href": "CONTRIBUTING.html#attribution",
+    "title": "Contribuer",
+    "section": "",
+    "text": "Ce Code de Conduite est adapté du Contributor Covenant, version 1.4, disponible à http://contributor-covenant.org/version/1/4"
+  }
+]
