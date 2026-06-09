@@ -2,6 +2,8 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/MaNouvellePage/manouvellepage.html",
+      "/presentation/presentation.html",
       "/posts/post-with-code/index.html",
       "/posts/welcome/index.html"
     ]

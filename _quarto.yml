@@ -5,10 +5,11 @@ website:
   description: "Site template et exemplaire de blog qu'il est possible de faire avec Quarto"
   site-url: https://atelier-site-statique-92e98f.gitpages.huma-num.fr/ # you must change this appropriately for RSS feeds to work properly
   title: "Template de site - atelier rennais de formation aux sites statiques"
-  
+
   navbar: # barre de menu horizontale supérieure, sidebar pour un menu sur le côté
     right:
       - about.qmd
+      - posts/MaNouvellePage/manouvellepage.qmd
       - icon: gitlab
         href: https://gitlab.huma-num.fr/ardoise/atelier-site-statique
       - icon: twitter

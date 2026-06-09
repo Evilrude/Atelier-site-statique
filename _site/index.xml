@@ -10,7 +10,45 @@
 <atom:link href="https://atelier-site-statique-92e98f.gitpages.huma-num.fr/index.xml" rel="self" type="application/rss+xml"/>
 <description>Site template et exemplaire de blog qu&#39;il est possible de faire avec Quarto</description>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Wed, 25 Mar 2026 23:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 08 Jun 2026 22:00:00 GMT</lastBuildDate>
+<item>
+  <title>Ma Nouvelle Page</title>
+  <dc:creator>Oanez Hélary</dc:creator>
+  <link>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/posts/MaNouvellePage/manouvellepage.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="titre-de-niveau-2" class="level2">
+<h2 class="anchored" data-anchor-id="titre-de-niveau-2">Titre de niveau 2</h2>
+<section id="titre-de-niveau-3" class="level3">
+<h3 class="anchored" data-anchor-id="titre-de-niveau-3">Titre de niveau 3</h3>
+<p>Blablbalabla</p>
+<p><em>Du texte en italiques</em></p>
+<ul>
+<li>Une<br>
+</li>
+<li>Liste</li>
+</ul>
+<p><a href="https://www.mshb.fr">Un lien</a></p>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <guid>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/posts/MaNouvellePage/manouvellepage.html</guid>
+  <pubDate>Mon, 08 Jun 2026 22:00:00 GMT</pubDate>
+</item>
+<item>
+  <title></title>
+  <link>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/presentation/presentation.html</link>
+  <description><![CDATA[ undefined ]]></description>
+  <guid>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/presentation/presentation.html</guid>
+  <pubDate>Mon, 08 Jun 2026 22:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Post With Code</title>
   <dc:creator>Harlow Malloc</dc:creator>

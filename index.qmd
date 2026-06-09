@@ -1,7 +1,9 @@
 ---
 title: "mon premier site statique" # Titre de la page d'accueil
 listing: # page qui contient une liste de contenu
-  contents: posts # ce qui s'affiche dans la liste
+  contents: 
+    - posts # ce qui s'affiche dans la liste
+    - presentation
   feed: true # flux RSS
   sort: "date desc" # derniers posts en premier
   type: default # type d'affichage des posts par défaut, autres valeurs : grid et table
@@ -11,3 +13,5 @@ listing: # page qui contient une liste de contenu
 page-layout: full # affichage pleine page. Autres valeurs : article ou custom
 title-block-banner: true # affichage du titre de la page en bannière
 ---
+
+Ici le markdown

@@ -144,7 +144,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this blog"
+    "text": "hghg About this blog"
   },
   {
     "objectID": "posts/welcome/index.html",
@@ -165,7 +165,7 @@
     "href": "index.html",
     "title": "mon premier site statique",
     "section": "",
-    "text": "Post With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nMar 26, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nMar 23, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
+    "text": "Ici le markdown\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMa Nouvelle Page\n\n\n\n\n\n\n\n\n\n\n\nJun 9, 2026\n\n\nOanez Hélary\n\n\n\n\n\n\n\n\n\n\n\n\nCréer un site statique avec Quarto\n\n\nAtelier Datalab Rennes - ARDoISE\n\n\n\n\n\n\n\n\nJun 9, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nMar 26, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nMar 23, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "CONTRIBUTING.html",
@@ -201,5 +201,19 @@
     "title": "Contribuer",
     "section": "",
     "text": "Ce Code de Conduite est adapté du Contributor Covenant, version 1.4, disponible à http://contributor-covenant.org/version/1/4"
+  },
+  {
+    "objectID": "posts/MaNouvellePage/manouvellepage.html",
+    "href": "posts/MaNouvellePage/manouvellepage.html",
+    "title": "Ma Nouvelle Page",
+    "section": "",
+    "text": "Blablbalabla\nDu texte en italiques\n\nUne\n\nListe\n\nUn lien"
+  },
+  {
+    "objectID": "posts/MaNouvellePage/manouvellepage.html#titre-de-niveau-2",
+    "href": "posts/MaNouvellePage/manouvellepage.html#titre-de-niveau-2",
+    "title": "Ma Nouvelle Page",
+    "section": "",
+    "text": "Blablbalabla\nDu texte en italiques\n\nUne\n\nListe\n\nUn lien"
   }
 ]
