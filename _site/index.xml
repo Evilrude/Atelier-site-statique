@@ -10,37 +10,7 @@
 <atom:link href="https://atelier-site-statique-92e98f.gitpages.huma-num.fr/index.xml" rel="self" type="application/rss+xml"/>
 <description>Site template et exemplaire de blog qu&#39;il est possible de faire avec Quarto</description>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Thu, 04 Jun 2026 22:00:00 GMT</lastBuildDate>
-<item>
-  <title>Ma nouvelle page</title>
-  <link>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/posts/NouvellePage/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="ma-nouvelle-page" class="level1">
-<h1>Ma nouvelle page</h1>
-<section id="a-des-titres" class="level2">
-<h2 class="anchored" data-anchor-id="a-des-titres">A des titres</h2>
-<p>Et là je dis des choses très intéressantes. Avec <a href="https://www.mshb.fr">des liens</a>.</p>
-<p>Et<br>
-- des<br>
-- listes</p>
-<p>Pour que la liste fonctionne :<br>
-1. Il ne faut pas<br>
-2. Oublier le retour à la ligne<br>
-3. Avec les doubles espaces.</p>
-
-
-</section>
-</section>
-
- ]]></description>
-  <guid>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/posts/NouvellePage/</guid>
-  <pubDate>Thu, 04 Jun 2026 22:00:00 GMT</pubDate>
-</item>
+<lastBuildDate>Wed, 25 Mar 2026 23:00:00 GMT</lastBuildDate>
 <item>
   <title>Post With Code</title>
   <dc:creator>Harlow Malloc</dc:creator>

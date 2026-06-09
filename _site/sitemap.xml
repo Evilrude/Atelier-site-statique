@@ -1,47 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://your-website-url.example.com/about.html</loc>
-    <lastmod>2026-03-26T16:30:12.935Z</lastmod>
-  </url>
-  <url>
-    <loc>https://your-website-url.example.com/posts/welcome/index.html</loc>
-    <lastmod>2026-03-26T16:30:12.934Z</lastmod>
-  </url>
-  <url>
-    <loc>https://your-website-url.example.com/index.html</loc>
-    <lastmod>2026-03-26T16:30:12.934Z</lastmod>
-  </url>
-  <url>
-    <loc>https://your-website-url.example.com/posts/post-with-code/index.html</loc>
-    <lastmod>2026-03-26T16:30:12.935Z</lastmod>
-  </url>
-  <url>
-    <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/index.html</loc>
-    <lastmod>2026-06-08T11:14:40.268Z</lastmod>
-  </url>
-  <url>
-    <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/posts/welcome/index.html</loc>
-    <lastmod>2026-05-20T15:35:07.056Z</lastmod>
-  </url>
-  <url>
-    <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/posts/post-with-code/index.html</loc>
-    <lastmod>2026-05-20T15:35:07.056Z</lastmod>
+    <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/presentation/presentation.html</loc>
+    <lastmod>2026-06-09T08:04:48.394Z</lastmod>
   </url>
   <url>
     <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/about.html</loc>
-    <lastmod>2026-05-20T15:35:07.055Z</lastmod>
+    <lastmod>2026-06-09T08:04:48.366Z</lastmod>
   </url>
   <url>
-    <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/posts/NouvellePage/index.html</loc>
-    <lastmod>2026-06-05T11:11:18.712Z</lastmod>
+    <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/posts/welcome/index.html</loc>
+    <lastmod>2026-06-09T08:04:48.368Z</lastmod>
   </url>
   <url>
-    <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/presentation/presentation.html</loc>
-    <lastmod>2026-06-08T11:11:52.964Z</lastmod>
+    <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/posts/post-with-code/index.html</loc>
+    <lastmod>2026-06-09T08:04:48.368Z</lastmod>
+  </url>
+  <url>
+    <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/index.html</loc>
+    <lastmod>2026-06-09T08:04:48.367Z</lastmod>
   </url>
   <url>
     <loc>https://atelier-site-statique-92e98f.gitpages.huma-num.fr/CONTRIBUTING.html</loc>
-    <lastmod>2026-06-04T08:46:21.786Z</lastmod>
+    <lastmod>2026-06-09T08:04:48.293Z</lastmod>
   </url>
 </urlset>

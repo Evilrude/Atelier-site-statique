@@ -1,59 +1,10 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this blog"
-  },
-  {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome To My Blog",
-    "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "mon premier site statique",
-    "section": "",
-    "text": "Ma nouvelle page\n\n\n\n\n\n\n\n\nJun 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nMar 26, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nMar 23, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "posts/post-with-code/index.html",
-    "href": "posts/post-with-code/index.html",
-    "title": "Post With Code",
-    "section": "",
-    "text": "This is a post with executable code."
-  },
-  {
-    "objectID": "posts/NouvellePage/index.html",
-    "href": "posts/NouvellePage/index.html",
-    "title": "Ma nouvelle page",
-    "section": "",
-    "text": "Et là je dis des choses très intéressantes. Avec des liens.\nEt\n- des\n- listes\nPour que la liste fonctionne :\n1. Il ne faut pas\n2. Oublier le retour à la ligne\n3. Avec les doubles espaces."
-  },
-  {
-    "objectID": "posts/NouvellePage/index.html#a-des-titres",
-    "href": "posts/NouvellePage/index.html#a-des-titres",
-    "title": "Ma nouvelle page",
-    "section": "",
-    "text": "Et là je dis des choses très intéressantes. Avec des liens.\nEt\n- des\n- listes\nPour que la liste fonctionne :\n1. Il ne faut pas\n2. Oublier le retour à la ligne\n3. Avec les doubles espaces."
-  },
-  {
-    "objectID": "presentation/presentation.html",
-    "href": "presentation/presentation.html",
-    "title": "Créer un site statique avec Quarto",
-    "section": "",
-    "text": "OANEZ\nBreton, aussi Datalabs à Brest et Lorient-Vannes Adresse générique IR* Huma-Num et Progedo Uniquement ALL-SHS\n\n\n\n\nAccompagnement\n\nPermanences ou rendez-vous\nALL-SHS\nBretagne\n\nOrientation\n\nDPO, ARDoISE, URFIST, SCD, etc.\nMSHB :\n\nplateformes HN (relais Huma-Num)\nPUD-B (relais Progedo)\nPACIHM\n\n\nFormation\n\nCycle d’ateliers\nFormations à la demande"
-  },
-  {
     "objectID": "presentation/presentation.html#les-ateliers-et-services-datalabs",
     "href": "presentation/presentation.html#les-ateliers-et-services-datalabs",
     "title": "Créer un site statique avec Quarto",
-    "section": "",
-    "text": "OANEZ\nBreton, aussi Datalabs à Brest et Lorient-Vannes Adresse générique IR* Huma-Num et Progedo Uniquement ALL-SHS\n\n\n\n\nAccompagnement\n\nPermanences ou rendez-vous\nALL-SHS\nBretagne\n\nOrientation\n\nDPO, ARDoISE, URFIST, SCD, etc.\nMSHB :\n\nplateformes HN (relais Huma-Num)\nPUD-B (relais Progedo)\nPACIHM\n\n\nFormation\n\nCycle d’ateliers\nFormations à la demande"
+    "section": "Les ateliers et services Datalabs",
+    "text": "Les ateliers et services Datalabs\n\nOANEZ\nBreton, aussi Datalabs à Brest et Lorient-Vannes Adresse générique IR* Huma-Num et Progedo Uniquement ALL-SHS\n\n\n\n\nAccompagnement\n\nPermanences ou rendez-vous\nALL-SHS\nBretagne\n\nOrientation\n\nDPO, ARDoISE, URFIST, SCD, etc.\nMSHB :\n\nplateformes HN (relais Huma-Num)\nPUD-B (relais Progedo)\nPACIHM\n\n\nFormation\n\nCycle d’ateliers\nFormations à la demande"
   },
   {
     "objectID": "presentation/presentation.html#latelier-de-la-donnée-ardoise",
@@ -67,14 +18,14 @@
     "href": "presentation/presentation.html#sommaire-de-la-formation",
     "title": "Créer un site statique avec Quarto",
     "section": "Sommaire de la formation",
-    "text": "Sommaire de la formation\n\n\nQue va-t-on produire exactement ? La base d’un site (Une page, un post, un menu) qu’ils pourront personnaliser en solo ensuite\nQuelles limites ?\nQuelles poursuites ?\n\n\n\n\nFondamentaux\nCréation pas à pas\n\nFondations du site\nCréation d’une page\nDéploiement et actualisation du site\nPersonnalisation\n\nSources"
+    "text": "Sommaire de la formation\n\n\nQue va-t-on produire exactement ? La base d’un site (Une page, un post, un menu) qu’ils pourront personnaliser en solo ensuite\nQuelles limites ?\nQuelles poursuites ?\n\n\n\nFondamentaux\nCréation pas à pas\n\nFondations du site\nCréation d’une page\nDéploiement et actualisation du site"
   },
   {
     "objectID": "presentation/presentation.html#les-sites-web",
     "href": "presentation/presentation.html#les-sites-web",
     "title": "Créer un site statique avec Quarto",
     "section": "Les sites web",
-    "text": "Les sites web\n\nKILIAN\n\nUn site web est un fichier ou un ensemble de fichiers qui interagissent ensemble, qui sont dans un espace défini, et connecté au web (un réseau de pages reliées entre elles et accessibles avec internet)\n\n\nFichiers de différents formats (principalement html) ;\nHébergement particulier (sécurité, ouverture, etc.) ;\nEspace identifié via une adresse URL (Uniform Resource Locator) ;\nRendu assuré par le navigateur.\n\n\n\n\n\nLes sites dynamiques\n\n\n\nS’appuient sur une base de données ;\nLe contenu de la page varie ;\n\nInconvénients :\n\n\n\nCompliqués à mettre en place (dépendances) ;\nInstables (interactions avec le serveur) ;\nLourds.\n\n\n\n\n\n\n\n\n\n\nLes sites statiques\n\n\n\nContenu fixe : pages prêtes à être affichées ;\nPeu de dépendances\n\nAvantages:\n\n\n\nFaciles à générer ;\nStables ;\nRapides et légers.\n\n\n\n\n\n\n\n\n\n\nSite statique avec Quarto\n\nDAMIEN\n\n= Système de publication utilisé comme générateur de sites statiques\n\n\nGénérateur :\n\nGénère l’arborescence de dossiers nécessaires ;\nGénère automatiquement des fichiers html à partir de fichiers Markdown\nNe prend pas en charge l’hébergement du site\n\n\n\n\n\nQuarto :\n\nGénéralement utilisé via RStudio ;\nPermet de voir les fichiers sources et les fichiers produits ;\nPas uniquement sites statiques : présentations, dashboard, etc."
+    "text": "Les sites web\n\nKILIAN\n\nUn site web est un fichier ou un ensemble de fichiers qui interagissent ensemble, qui sont dans un espace défini, et connecté au web (un réseau de pages reliées entre elles et accessibles avec internet)\n\n\nFichiers de différents formats (principalement html) ;\nHébergement particulier (sécurité, ouverture, etc.) ;\nEspace identifié via une adresse URL (Uniform Resource Locator) ;\nRendu assuré par le navigateur."
   },
   {
     "objectID": "presentation/presentation.html#formats-de-fichiers",
@@ -91,25 +42,11 @@
     "text": "Chaîne d’application\n\nInstaller RStudio et Git ;\nSe créer un compte sur une forge ;\nCréer une clé ssh et l’ajouter au compte sur la forge ;\nForker le template ;\nClôner son fork en local ;\nPersonnaliser le site en local, puis actualiser la version en ligne en utilisant git ;\nSéparer sa branche du template d’origine"
   },
   {
-    "objectID": "presentation/presentation.html#présentation-du-repo",
-    "href": "presentation/presentation.html#présentation-du-repo",
+    "objectID": "presentation/presentation.html#présentation-du-repo-et-de-son-arborescence",
+    "href": "presentation/presentation.html#présentation-du-repo-et-de-son-arborescence",
     "title": "Créer un site statique avec Quarto",
-    "section": "Présentation du repo",
-    "text": "Présentation du repo"
-  },
-  {
-    "objectID": "presentation/presentation.html#créer-une-clé-ssh",
-    "href": "presentation/presentation.html#créer-une-clé-ssh",
-    "title": "Créer un site statique avec Quarto",
-    "section": "Créer une clé ssh",
-    "text": "Créer une clé ssh\n\nvia Git Gui (1/5)\nAller sur “git Gui”, Help &gt; Show SSH Key\n\nCliquer sur “Generate Key”, choisissez votre passphrase et cliquer sur “OK”.\n\n\n\nCréer une clé ssh via Git Gui (2/5)\n  Votre clé a été créée !\n\n\n\nCréer une clé ssh via Git Gui (3/5)\nCliquer sur votre avatar en haut à gauche. Aller dans “edit profile” &gt; SSH keys. Cliquer sur “add new key”.\n\n\n\n\nCréer une clé ssh via Git Gui (4/5)\nColler votre clé fraîchement générée sur Git Gui dans le champ “Key” puis cliquer sur “Add key”.\n\n\n\n\nCréer une clé ssh via Git Gui (5/5)\nAller dans l’onglet “terminal” (à droite de l’onglet “Console”) dans Rstudio.\n\nPuis entrer la ligne suivante (en remplaçant l’exemple par votre adresse) :\ngit config --global user.email \"Prénom.Nom@univ-rennes2.fr\"\n\n\n\nCréer une clé ssh via la console\n\nOuvrir le terminal\nssh-keygen -t ed25519 -C \"email@email.com\"\nFaire Entrée\nChoisir (ou non) une passphrase\nSur Gitlab, aller dans “SSH Keys”\nCliquer sur “Add new key”\nCopier/coller le contenu de la clé dont le fichier termine par .pub"
-  },
-  {
-    "objectID": "presentation/presentation.html#forker-le-template",
-    "href": "presentation/presentation.html#forker-le-template",
-    "title": "Créer un site statique avec Quarto",
-    "section": "Forker le template",
-    "text": "Forker le template\n\n\n\nAller sur la page du template sur la forge :  https://gitlab.huma-num.fr/ardoise/atelier-site-statique\nCliquer sur “Fork” \n\n\n\n\nChanger le nom du projet\nChoisir un “namespace”\nCliquer sur “Fork project”"
+    "section": "Présentation du repo et de son arborescence",
+    "text": "Présentation du repo et de son arborescence\n├───📁.quarto                # ❌Cache du projet \n│   └───📁project-cache\n├───📁posts                  # ✅ Dossier contenant les differents posts\n│   ├───📁post-with-code     # ✅ Contenu d'un posts\n│   └───📁welcome            # ✅ Contenu d'un posts\n├───📁presentation           # ❌ Fichier contenant le support de présentation de l'atelier \n│   ├───📁css\n│   └───📁images\n├───📁_site                  # ❌ Render des fichiers placé automatiquement ici (❌ Ne rien éditer directement dedans)\n├───🗒️_quarto.yml            # ✅ Fichier de configuration\n├───🗒️styles.css             # ✅ Personnalisation du site \n├───🗒️index.qmd              # ✅ Page d'accueil du site\n├───🗒️about.qmd              # ✅ Page supplémentaire\n└───🗒README.md              # ❌ Informations sur les autres fichiers du même répertoire"
   },
   {
     "objectID": "presentation/presentation.html#interface-de-rstudio",
@@ -119,74 +56,116 @@
     "text": "Interface de RStudio\n\n\n4 espaces :\n\nEspace de travail principal : script en cours de rédaction\n\nConsole et terminal : messages d’erreurs\n\nEnvironnement interne : espace git\nFichiers, visualisations et packages"
   },
   {
-    "objectID": "presentation/presentation.html#partie-connexion-locale-distante-kilian",
-    "href": "presentation/presentation.html#partie-connexion-locale-distante-kilian",
+    "objectID": "presentation/presentation.html#créer-une-clé-ssh",
+    "href": "presentation/presentation.html#créer-une-clé-ssh",
     "title": "Créer un site statique avec Quarto",
-    "section": "Partie connexion locale-distante (Kilian)",
-    "text": "Partie connexion locale-distante (Kilian)\n\n\nConnexion à gitlab\nFork du template\nClone du template et passage en local"
+    "section": "Créer une clé ssh",
+    "text": "Créer une clé ssh\nvia Git Gui (1/5)\nAller sur “git Gui”, Help &gt; Show SSH Key\n\nCliquer sur “Generate Key”, choisissez votre passphrase et cliquer sur “OK”."
+  },
+  {
+    "objectID": "presentation/presentation.html#forker-le-template",
+    "href": "presentation/presentation.html#forker-le-template",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Forker le template",
+    "text": "Forker le template\n\n\n\nAller sur la page du template sur la forge :  https://gitlab.huma-num.fr/ardoise/atelier-site-statique\nCliquer sur “Fork” \n\n\n\n\nChanger le nom du projet\nChoisir un “namespace”\nCliquer sur “Fork project”"
+  },
+  {
+    "objectID": "presentation/presentation.html#partie-connexion-locale-distante-13",
+    "href": "presentation/presentation.html#partie-connexion-locale-distante-13",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Partie connexion locale-distante (1/3)",
+    "text": "Partie connexion locale-distante (1/3)\n⚠️cette partie la nécéssite d’avoir “FORK” le projet⚠️\nCréer un nouveau projet dans Rstudio : File &gt; New project &gt; Version Control &gt; Git et cliquer sur “Create Project”."
+  },
+  {
+    "objectID": "presentation/presentation.html#site-local",
+    "href": "presentation/presentation.html#site-local",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Site local",
+    "text": "Site local\n\n\nLe contenu du répertoire en ligne a été importé\n 3 éléments sont particulièrement importants :\n\n\n\nposts : contenu du site\n\nindex.qmd : page d’accueil\n\n_quarto.yml : fichier de configuration\n\n\n\nNous allons créer une nouvelle page pour notre site et revenir sur ces trois éléments au fur et à mesure."
   },
   {
     "objectID": "presentation/presentation.html#markdown",
     "href": "presentation/presentation.html#markdown",
     "title": "Créer un site statique avec Quarto",
     "section": "Markdown",
-    "text": "Markdown\n\nOANEZ\nIl peut y avoir jusqu’à 5 niveaux de titres Citations avec &gt;\n\nLes fichiers .qmd sont écrits en markdown puis transformés en html. Vous allez donc écrire le contenu de votre site en markdown, la syntaxe de base est la suivante :\n\nNiveaux de titre : #\n# Titre de niveau 1\n## Titre de niveau 2\nLiens : [Texte du lien](lien)\nImages : ![Légende de l'image](lien de l'image)\nRetour à la ligne : double espace\nTableaux :\n\n\n| Nom première colonne  | Nom deuxième colonne | Nom troisième colonne |\n| :--------------- |:---------------:| -----:|\n| Valeur alignée à gauche  |   Valeur centrée|  Valeur alignée à droite |\n\n\nMise en forme de texte\n\nliste à puces : - ou * en début de ligne suivi d’une espace\n\nliste numérotée : 1. en début de ligne suivi d’une espace f\nGras et italique : encadrement par * ou _\n\n\nUn pour l’italique *texte en italiques*\n\nDeux pour le gras **texte en gras**\n\nTrois pour les deux ***italique et gras*** _**fonctionne aussi**_\n\nBarré : encadrement par deux ~ ~~barré~~\n\nCaractère d’échappement :  Pour voir l'underscore \\_ sans mise en forme\n\n\n\nVous pouvez trouver de la documentation en ligne. Voir par exemple Basic Syntax\n\nProblème des underscores pour l’italique et les *"
+    "text": "Markdown\n\nOANEZ\nIl peut y avoir jusqu’à 5 niveaux de titres Citations avec &gt;\n\nLes fichiers .qmd sont écrits en markdown puis transformés en html. Vous allez donc écrire le contenu de votre site en markdown, la syntaxe de base est la suivante :\n\nNiveaux de titre : #\n# Titre de niveau 1\n## Titre de niveau 2\nLiens : [Texte du lien](lien)\nImages : ![Légende de l'image](lien de l'image)\nRetour à la ligne : double espace\nTableaux :\n\n\n| Nom première colonne  | Nom deuxième colonne | Nom troisième colonne |\n| :--------------- |:---------------:| -----:|\n| Valeur alignée à gauche  |   Valeur centrée|  Valeur alignée à droite |"
   },
   {
     "objectID": "presentation/presentation.html#métadonnées-des-fichiers",
     "href": "presentation/presentation.html#métadonnées-des-fichiers",
     "title": "Créer un site statique avec Quarto",
     "section": "Métadonnées des fichiers",
-    "text": "Métadonnées des fichiers\n= informations à propos du fichier\n\nEn-tête YAML des fichiers Markdown\n\nEncadrée par ---\n\npropriété: valeur\n\n\n\n\nQuelques métadonnées conseillées\n\n\n Indispensable :\n\n\n\ntitle: ‘Titre de la page, pas celui du fichier’\n\n\n\nFortement conseillées :\n\n\n\ndate: yyyy-mm-dd\nauthors: “nom de l’auteur”\ntags: [“mot-clé”] Pour décrire le contenu et naviguer entre les pages\n\n\n\n Utiles :\n\n\n\ncategories: [“catégorie1”, “catégorie2”] Pour permettre une navigation par catégories\nimage: image.jpg Pour définir une image de présentation de la page\ndescription: “description de la page” Améliore l’indexation et facilite la compréhension"
+    "text": "Métadonnées des fichiers\n= informations à propos du fichier\n\nEn-tête YAML des fichiers Markdown\n\nEncadrée par ---\n\npropriété: valeur"
   },
   {
     "objectID": "presentation/presentation.html#créer-une-nouvelle-page-pour-le-site",
     "href": "presentation/presentation.html#créer-une-nouvelle-page-pour-le-site",
     "title": "Créer un site statique avec Quarto",
     "section": "Créer une nouvelle page pour le site",
-    "text": "Créer une nouvelle page pour le site\n\nPar convention, on fait un dossier par page, qui prend le nom court de la page sans caractères spéciaux. On mettra dans ce dossier le fichier index.qmd qui correspondra à la page elle-même, ainsi que les autres fichiers utiles à la page. Par exemple les images qu’elle mobilisera.\n\nUne page correspond à un fichier .qmd qui sera converti en html par Quarto.\n Convention :\n\n\n\nUn dossier par page –&gt; /!\\ au nom\nPage = index.qmd\nUn dossier pour le contenu (ici “posts”)\n\n\n\n\n\nCréation de la page pas à pas\n\n\n\n\nAller dans le dossier “posts”\nCréer un nouveau dossier “NouvellePage”\nCréer un nouveau fichier Quarto Document\nLe nommer “index.qmd”\n\n\n\n\n\n\n\n\n\n\nCompléter la page\n\n\n\n\nModifier les métadonnées\n\n\n\nChanger le title\nAjouter une date\nAjouter un auteur\nAjouter des mots-clés\n\n\n\nAjouter du contenu\nRender"
+    "text": "Créer une nouvelle page pour le site\n\nPar convention, on fait un dossier par page, qui prend le nom court de la page sans caractères spéciaux. On mettra dans ce dossier le fichier index.qmd qui correspondra à la page elle-même, ainsi que les autres fichiers utiles à la page. Par exemple les images qu’elle mobilisera.\n\nUne page correspond à un fichier .qmd qui sera converti en html par Quarto.\n Convention :\n\n\n\nUn dossier par page –&gt; /!\\ au nom\nPage = index.qmd\nUn dossier pour le contenu (ici “posts”)"
+  },
+  {
+    "objectID": "presentation/presentation.html#le-fichier-racine-index.qmd",
+    "href": "presentation/presentation.html#le-fichier-racine-index.qmd",
+    "title": "Créer un site statique avec Quarto",
+    "section": "Le fichier racine index.qmd",
+    "text": "Le fichier racine index.qmd\n\nLa nouvelle page est déjà listée sur la page d’accueil : c’est grâce à la configuration de cette dernière\n\n\n\n\nPage d’accueil du dossier où il est situé\nlisting: permet d’afficher un ensemble de pages au sein de la page\n\nTester :\n\n\n\nchanger contents: posts en content: presentation\n\nchanger filter-ui: false en filter-ui: true\n\najouter du contenu au fichier\n\n\n\n\n\n\n\n\nDocumentation sur :\n- le listing de documents dans Quarto\n- le page-layout"
   },
   {
     "objectID": "presentation/presentation.html#le-fichier-_quarto.yml",
     "href": "presentation/presentation.html#le-fichier-_quarto.yml",
     "title": "Créer un site statique avec Quarto",
     "section": "Le fichier _quarto.yml",
-    "text": "Le fichier _quarto.yml\n\n\nFichier de configuration :\n\n\n\nmétadonnées générales du site (website:),\nmenu (navbar:),\nchoix du thème (theme:).\n\n\n/!\\ aux indentations\nAjouter la nouvelle page au menu :\n\n\n\ndans website: &gt; navbar: &gt; right:\n\najouter un élément de liste : -\n\najouter le nom de la page : - index.qmd\n\npréciser le chemin de la page depuis le fichier _quarto.yml : posts/NouvellePage/index.qmd\nrender sur la page d’accueil (index.qmd)\n\n\n\n\n\n\n\n\nChemin relatif\n\n\n\n/ : passage d’un dossier à un autre\npas d’extension = dossier\nextension = fichier\npour “remonter” : ../\n\n\n\n\nPar exemple, si je voulais afficher ici (chemin depuis la racine : presentation/presentation.qmd) une image qui est dans le post “Welcome” (chemin depuis la racine : posts/welcome/thumbnail.jpg), j’écrirais : ../posts/welcome/thumbnail.jpg\n\n\n\n\n\n“Racine” = le dossier d’origine du projet\n\n\n\nAjouter la page au menu sous un autre nom\nDuppliquer l’élément en deux pour préciser le texte à afficher et le lien auquel renvoie ce texte :\n\n\nnavbar:\n  right:\n    - posts/NouvellePage/index.qmd\ndevient\nnavbar:\n  right:\n    - text: \"Passionnant\"\n      href: \"posts/NouvellePage/index.qmd\"\n\n \n\n\n\n\nN’hésitez pas à parcourir la documentation pour découvrir de nouvelles manières de personnaliser votre site. Par exemple la page sur la navigation ou encore la page plus globale des options."
+    "text": "Le fichier _quarto.yml\n\n\nFichier de configuration :\n\n\n\nmétadonnées générales du site (website:),\nmenu (navbar:),\nchoix du thème (theme:).\n\n\n/!\\ aux indentations"
   },
   {
-    "objectID": "presentation/presentation.html#ajouter-la-page-au-menu-du-site",
-    "href": "presentation/presentation.html#ajouter-la-page-au-menu-du-site",
+    "objectID": "presentation/presentation.html#envoyer-les-modifications-sur-le-site-en-ligne",
+    "href": "presentation/presentation.html#envoyer-les-modifications-sur-le-site-en-ligne",
     "title": "Créer un site statique avec Quarto",
-    "section": "Ajouter la page au menu du site",
-    "text": "Ajouter la page au menu du site"
+    "section": "Envoyer les modifications sur le site en ligne",
+    "text": "Envoyer les modifications sur le site en ligne\n\n\nEnvoi des modifications locales à gitlab\nMettre le site en ligne (pipeline editor)\nPartie deploy/pages -&gt; paramètres par défaut (bien donner l’accès à tout le monde)\nRegarder si on peut bien accéder aux sites des autres\n\n\nEn utilisant l’interface de RStudio\n\n\n\nCliquer sur “Version controle”\nCliquer sur “Commit”\n\nSélectionner toutes les modifications à prendre en compte\nAjouter un commentaire présentant les modifications\nCliquer sur “Commit”\n\nCliquer sur “Push Branch”\n\nEntrer votre Pass Phrase et valider\n\nClose"
   },
   {
-    "objectID": "presentation/presentation.html#partie-déploiement-intégration-continue-oanez",
-    "href": "presentation/presentation.html#partie-déploiement-intégration-continue-oanez",
+    "objectID": "presentation/presentation.html#vérification-du-site-en-ligne",
+    "href": "presentation/presentation.html#vérification-du-site-en-ligne",
     "title": "Créer un site statique avec Quarto",
-    "section": "Partie déploiement, intégration continue (Oanez)",
-    "text": "Partie déploiement, intégration continue (Oanez)\n\n\nEnvoi des modifications locales à gitlab\nMettre le site en ligne (pipeline editor)\nPartie deploy/pages -&gt; paramètres par défaut (bien donner l’accès à tout le monde)\nRegarder si on peut bien accéder aux sites des autres"
+    "section": "Vérification du site en ligne",
+    "text": "Vérification du site en ligne\n\nAller sur votre répertoire sur la forge\nRegarder si un commit est apparu dans l’historique"
   },
   {
     "objectID": "presentation/presentation.html#séparer-sa-branche-du-template-dorigine",
     "href": "presentation/presentation.html#séparer-sa-branche-du-template-dorigine",
     "title": "Créer un site statique avec Quarto",
     "section": "Séparer sa branche du template d’origine",
-    "text": "Séparer sa branche du template d’origine\n\nAller sur la forge\nAller dans les paramètres du projet bis &gt; General &gt; Advanced\n“Remove fork relationship”"
+    "text": "Séparer sa branche du template d’origine\n\n\n\nAller sur la forge\nDans les paramètres du projet\nSettings &gt; General &gt; Advanced\n“Remove fork relationship”\nÉcrire le texte de confirmation -&gt; Confirm"
   },
   {
-    "objectID": "presentation/presentation.html#temps-libre-de-personnalisation",
-    "href": "presentation/presentation.html#temps-libre-de-personnalisation",
-    "title": "Créer un site statique avec Quarto",
-    "section": "Temps libre de personnalisation",
-    "text": "Temps libre de personnalisation\n\n\nNaviguer dans la documentation (et si vous ne trouvez pas ce que vous cherchez, demandez-nous)\nBilan"
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
   },
   {
-    "objectID": "presentation/presentation.html#bonus",
-    "href": "presentation/presentation.html#bonus",
-    "title": "Créer un site statique avec Quarto",
-    "section": "Bonus",
-    "text": "Bonus\n\n\nCatégories et navigation par catégories\nRéseaux sociaux icônes : mettre leur compte sur le site\nFaire un flux RSS\nThème sombre/lumineux\nPersonnalisation du thème\nIntégration d’une vidéo"
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "mon premier site statique",
+    "section": "",
+    "text": "Post With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nMar 26, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nMar 23, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "CONTRIBUTING.html",
@@ -222,26 +201,5 @@
     "title": "Contribuer",
     "section": "",
     "text": "Ce Code de Conduite est adapté du Contributor Covenant, version 1.4, disponible à http://contributor-covenant.org/version/1/4"
-  },
-  {
-    "objectID": "presentation/presentation.html#le-fichier-racine-index.qmd",
-    "href": "presentation/presentation.html#le-fichier-racine-index.qmd",
-    "title": "Créer un site statique avec Quarto",
-    "section": "Le fichier racine index.qmd",
-    "text": "Le fichier racine index.qmd\n\nLa nouvelle page est déjà listée sur la page d’accueil : c’est grâce à la configuration de cette dernière\n\n\n\n\nPage d’accueil du dossier où il est situé\nlisting: permet d’afficher un ensemble de pages au sein de la page\n\nTester :\n\n\n\nchanger contents: posts en content: presentation\n\nchanger filter-ui: false en filter-ui: true\n\najouter du contenu au fichier\n\n\n\n\n\n\n\n\n\nDocumentation sur :\n- le listing de documents dans Quarto\n- le page-layout"
-  },
-  {
-    "objectID": "presentation/presentation.html#présentation-du-repo-et-de-son-arborescence",
-    "href": "presentation/presentation.html#présentation-du-repo-et-de-son-arborescence",
-    "title": "Créer un site statique avec Quarto",
-    "section": "Présentation du repo et de son arborescence",
-    "text": "Présentation du repo et de son arborescence\n├───📁.quarto                # ❌Cache du projet \n│   └───📁project-cache\n├───📁posts                  # ✅ Dossier contenant les differents posts\n│   ├───📁post-with-code     # ✅ Contenu d'un posts\n│   └───📁welcome            # ✅ Contenu d'un posts\n├───📁presentation           # ❌ Fichier contenant le support de présentation de l'atelier \n│   ├───📁css\n│   └───📁images\n├───📁_site                  # ❌ Render des fichiers placé automatiquement ici (❌ Ne rien éditer directement dedans)\n├───🗒️_quarto.yml            # ✅ Fichier de configuration\n├───🗒️styles.css             # ✅ Personnalisation du site \n├───🗒️index.qmd              # ✅ Page d'accueil du site\n├───🗒️about.qmd              # ✅ Page supplémentaire\n└───🗒README.md              # ❌ Informations sur les autres fichiers du même répertoire"
-  },
-  {
-    "objectID": "presentation/presentation.html#partie-connexion-locale-distante-13",
-    "href": "presentation/presentation.html#partie-connexion-locale-distante-13",
-    "title": "Créer un site statique avec Quarto",
-    "section": "Partie connexion locale-distante (1/3)",
-    "text": "Partie connexion locale-distante (1/3)\n⚠️cette partie la nécéssite d’avoir “FORK” le projet⚠️\nCréer un nouveau projet dans Rstudio : File &gt; New project &gt; Version Control &gt; Git et cliquer sur “Create Project”.\n\n\n\n\nPartie connexion locale-distante (2/3)\n\nNB : Prenez le bon lien SSH !\n\n\n\nPartie connexion locale-distante (3/3)\n\nLe repo va se cloner à l’endroit de votre espace de travail paramétré dans Rstudio."
   }
 ]
