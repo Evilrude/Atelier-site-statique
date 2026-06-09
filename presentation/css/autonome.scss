@@ -1,0 +1,130 @@
+/*-- scss:defaults --*/
+
+// Couleurs
+$active-color: #df2469;
+$primary-color: #E62B04;
+$example-color: #E8721C;
+$link-color: $active-color;
+//$link-color-hover: color.scale($active-color, $lightness: 20%);
+$selection-color: #fff;
+$selection-background-color: $active-color;
+
+// Taille des titres
+$heading1-size: 2.5em;
+$heading2-size: 1.6em;
+$heading3-size: 1.3em;
+
+// Police
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100;400;600;700&display=swap');
+$font-family-sans-serif: "League Spartan", sans-serif;
+
+
+
+/*-- scss:rules --*/
+
+
+// GÉNÉRALES
+
+.reveal{
+  font-family: $font-family-sans-serif;
+  font-weight: 400;
+  text-align: left;
+  background-color: white;
+  color: black;
+}
+
+.reveal div[class*=slides] {
+  width: 80% !important;
+}
+
+.reveal h1 {
+  font-size: $heading1-size;
+  font-weight: 700;
+  color: white;
+}
+
+.reveal h2 {
+    color: $primary-color;
+    font-weight: 600;
+    font-size: $heading2-size;
+}
+  
+.reveal h3 {
+    color: $primary-color;
+    font-weight: 600;
+    font-size: $heading3-size;
+}
+  
+  
+.reveal code {
+    color: $example-color !important;
+    font-weight:100;
+}
+  
+.reveal strong {
+  color: $primary-color;
+}
+
+.reveal ul ul {
+  font-size: 0.8em;
+}
+
+.reveal ul ol {
+  font-size: 0.8em;
+}
+
+.reveal ol ul {
+  font-size: 0.8em;
+}
+
+.reveal ul ul ul {
+  font-size: 0.6em;
+}
+
+.reveal .slide-number, ::marker {
+    color: $primary-color;
+}
+
+.reveal section img[class*=illustration]{
+  position: relative;
+  display: block;
+  margin: auto;
+}
+
+.reveal figcaption {
+  text-align: center;
+}
+.reveal figcaption a {
+  font-size: 0.6em;
+}
+
+.reveal aside div p {
+  font-size: 0.75em;
+}
+
+  
+// DIAPOSITIVES DE TITRE
+
+
+#title-slide {
+  color: white;
+  text-align: center;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+
+  .date {
+    font-size: 0.6em;
+    margin: 80px 0px 0px;
+  }
+  .author.names, {
+    font-size: 1em;
+  }
+
+}
+
+.reveal section[class*=level1] {
+  color: #fff;
+  font-weight: 600;
+  margin: 10% 0 0 0;
+}
+

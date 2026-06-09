@@ -1,0 +1,12 @@
+pages:
+  stage: deploy
+  script:
+    - mkdir .public #crée un dossier caché "public"
+    - cp -r _site/* .public/  #envoie tout le contenu qui a été converti par la commande quarto render et qui se trouve dans _site vers le nouveau dossier caché
+    - cp -r presentation/* .public
+    - mv .public public # envoi tout le contenu du dossier caché .public vers le dossier de publication de gitlab qui s'appelle public (sans le point)
+  artifacts: #résultat de l'opération ci-dessous
+    paths:
+      - public/  #sert le contenu du dossier public qui contient l'artefact (=le site) à partir de l'URL par défaut 
+  only:
+    - main #ce script ne s'appliquera qu'à la branche principale (par défaut `main`)

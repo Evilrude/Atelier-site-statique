@@ -1,0 +1,838 @@
+---
+title: "Créer un site statique avec Quarto"
+subtitle: "Atelier Datalab Rennes - ARDoISE"
+date: 2026-06-09
+date-format: long
+lang: fr
+authors: 
+  - name: "Kilian Heutte"
+    email: "kilian.heutte@univ-rennes2.fr"
+  - name: "Oanez Hélary"
+    email: "oanez.helary@mshb.fr"
+  - name: "Damien Belvèze"
+    email: "damien.belveze@univ-rennes.fr"
+    
+format: 
+    revealjs:
+      logo: images/logo-Datalab-ARDoISE.png
+      footer: "MIT ARDoISE Datalab MSHB"
+      slide-number: true
+      show-slide-number: all
+      title-slide-attributes:
+          data-background-gradient: "linear-gradient(90deg, #E8721C 0%, #E62B04 50%, #DF2469 100%)"
+          slide-number: c/t
+         #show-slide-number: print
+      notes: true
+      #show-notes: separate-page
+      #embed-resources: true
+      transition: convex
+      from: markdown+emoji
+      theme: [default, css/autonome.scss]
+      
+      width: 1280
+      height: 720
+      margin: 0
+      min-scale: 1
+      max-scale: 1
+      
+      reveal_plugins: [menu, notes]
+      #reveal_options: 
+        #menu: 
+          #numbers: true
+
+---
+
+## Les ateliers et services Datalabs
+
+::: notes
+OANEZ
+
+Breton, aussi Datalabs à Brest et Lorient-Vannes
+Adresse générique
+IR* Huma-Num et Progedo
+Uniquement ALL-SHS
+:::
+
+:::: {.columns}
+
+::: {.column width="50%"}
+- Accompagnement
+  - Permanences ou rendez-vous
+  - ALL-SHS
+  - Bretagne
+- Orientation
+  - DPO, ARDoISE, URFIST, SCD, etc.
+  - MSHB : 
+    - plateformes HN (relais Huma-Num)
+    - PUD-B (relais Progedo)
+    - PACIHM
+- Formation
+  - **Cycle d'ateliers**
+  - Formations à la demande
+:::
+
+::: {.column width="50%"}
+![](images/logo-Datalabs_couleur.png){style="width:800px; height:auto;" class="illustration"} 
+![](images/Logos_Rennes.png)
+:::
+
+::::
+## L'atelier de la donnée ARDoISE
+
+::: notes
+Pas que PGD et dépôt de données, mais les deux pans majeurs
+:::
+
+:::: {.columns}
+
+::: {.column width="50%"}
+- **Réseau** d'appui à la recherche
+  - Rennais
+  - STM et ALL-SHS
+- Science ouverte
+  - PGD
+  - Dépôt de données (hors Nakala)
+  - Ouverture des codes sources et logiciels
+- Accompagnement et orientation
+- Formations doctorales
+- Atelier de la donnée
+
+:::
+
+::: {.column width="50%" align-items="center"}
+![](images/logo_ardoise.png){style="width:350px; height:auto;" class="illustration"} 
+:::
+
+::::
+
+## Sommaire de la formation
+
+::: {.notes}
+- Que va-t-on produire exactement ? La base d'un site (Une page, un post, un menu) qu'ils pourront personnaliser en solo ensuite
+- Quelles limites ? 
+- Quelles poursuites ?
+:::
+
+- Fondamentaux
+- Création pas à pas
+<ul>
+- Fondations du site
+- Création d'une page
+- Déploiement et actualisation du site
+</ul>
+
+# Fondamentaux {data-background-gradient="linear-gradient(90deg, #E8721C 0%, #E62B04 50%, #DF2469 100%)"}
+
+![](images/tirets-blanc.png){style="width:75%; height:auto;" class="tirets"} 
+
+
+## Les sites web
+
+::: notes
+KILIAN
+:::
+
+Un site web est un fichier ou un ensemble de fichiers qui interagissent ensemble, qui sont dans un espace défini, et connecté au web (un réseau de pages reliées entre elles et accessibles avec internet)
+
+::: {.fragment}
+- Fichiers de différents formats (principalement html) ; 
+- Hébergement particulier (sécurité, ouverture, etc.) ;
+- Espace identifié via une adresse URL (Uniform Resource Locator) ; 
+- Rendu assuré par le navigateur.
+
+![](images/ExHTML.png){style="width:70%; height:auto;" class="illustration"}
+:::
+
+
+--- 
+
+### Les sites dynamiques
+
+:::: {.columns}
+
+::: {.column width="45%"}
+- S'appuient sur une base de données ; 
+- Le contenu de la page varie ; 
+
+Inconvénients :
+
+<ul>
+::: {.incremental}
+- Compliqués à mettre en place (dépendances) ;
+- Instables (interactions avec le serveur) ;
+- Lourds.
+:::
+</ul>
+
+:::
+
+::: {.column width="55%"}
+![](images/Site_Rennes2.png){style="width:800px; height:auto;" class="illustration"} 
+:::
+
+::::
+
+---
+
+### Les sites statiques
+
+:::: {.columns}
+
+::: {.column width="45%"}
+- Contenu fixe : pages prêtes à être affichées ; 
+- Peu de dépendances
+
+Avantages:
+
+<ul>
+::: {.incremental}
+- Faciles à générer ; 
+- Stables ; 
+- Rapides et légers.
+:::
+</ul>
+:::
+
+::: {.column width="55%"}
+![](images/CollabScore.png){style="width:800px; height:auto;" class="illustration"} 
+:::
+
+::::
+
+--- 
+
+### Site statique avec Quarto
+
+::: notes
+DAMIEN
+:::
+
+
+= Système de publication utilisé comme générateur de sites statiques
+
+::: {.fragment}
+- Générateur : 
+  - Génère l'arborescence de dossiers nécessaires ; 
+  - Génère automatiquement des fichiers html à partir de fichiers Markdown
+  - Ne prend pas en charge l'hébergement du site
+:::
+
+::: {.fragment}
+- Quarto : 
+  - Généralement utilisé via RStudio ; 
+  - Permet de voir les fichiers sources et les fichiers produits ;
+  - Pas uniquement sites statiques : présentations, dashboard, etc.
+:::
+
+---
+
+## Formats de fichiers
+Il en existe plusieurs, mais il est seulement important de connaître la fonction de 4 d'entre eux :   
+
+<ul>
+
+::: {.fragment}
+**.html** : contenu du site web 
+:::
+
+::: {.fragment}
+**.md** (markdown) : utilisé pour écrire le contenu (sera transformé en html)   
+Vous allez utiliser du quarto markdown, dont l'extension est .qmd
+:::
+
+::: {.fragment}
+**.yml** (yaml) : métadonnées du markdown + fichiers de configuration
+:::
+
+::: {.fragment}
+**.css** : mise en forme du contenu (feuilles de style)
+:::
+
+</ul>
+
+## Chaîne d'application
+1. Installer RStudio et Git ; 
+2. Se créer un compte sur une forge ; 
+3. Créer une clé ssh et l'ajouter au compte sur la forge ;
+4. Forker le template ; 
+5. Clôner son fork en local ;
+6. Personnaliser le site en local, puis actualiser la version en ligne en utilisant git ; 
+7. Séparer sa branche du template d'origine
+
+## Présentation du repo et de son arborescence
+
+```bash
+├───📁.quarto                # ❌Cache du projet 
+│   └───📁project-cache
+├───📁posts                  # ✅ Dossier contenant les differents posts
+│   ├───📁post-with-code     # ✅ Contenu d'un posts
+│   └───📁welcome            # ✅ Contenu d'un posts
+├───📁presentation           # ❌ Fichier contenant le support de présentation de l'atelier 
+│   ├───📁css
+│   └───📁images
+├───📁_site                  # ❌ Render des fichiers placé automatiquement ici (❌ Ne rien éditer directement dedans)
+├───🗒️_quarto.yml            # ✅ Fichier de configuration
+├───🗒️styles.css             # ✅ Personnalisation du site 
+├───🗒️index.qmd              # ✅ Page d'accueil du site
+├───🗒️about.qmd              # ✅ Page supplémentaire
+└───🗒README.md              # ❌ Informations sur les autres fichiers du même répertoire
+```
+
+## Interface de RStudio
+
+:::: {.columns}
+
+::: {.column width=55%;}
+4 espaces :  
+
+- Espace de travail principal : script en cours de rédaction  
+- Console et terminal : messages d'erreurs  
+- Environnement interne : espace git 
+- Fichiers, visualisations et packages  
+:::
+
+::: {.column width=45%;}
+![](images/8_Fork_RStudio.png){style="width:90%; height:auto;"}  
+:::
+
+::::
+
+
+# Création du site {data-background-gradient="linear-gradient(90deg, #E8721C 0%, #E62B04 50%, #DF2469 100%)"}
+![](images/tirets-blanc.png){style="width:75%; height:auto;" class="tirets"} 
+
+## Créer une clé ssh 
+### via Git Gui (1/5)
+
+Aller sur "git Gui", Help > Show SSH Key
+
+![](images/image14.png)
+
+Cliquer sur "Generate Key", choisissez votre *passphrase* et cliquer sur "OK".
+
+--- 
+
+### Créer une clé ssh via Git Gui (2/5)
+
+![](images/image15.png){style="width:25%; height:auto;" class="illustration"} 
+![](images/image16.png){style="width:25%; height:auto;" class="illustration"} 
+Votre clé a été créée !
+
+---
+
+### Créer une clé ssh via Git Gui (3/5)
+
+Cliquer sur votre avatar en haut à gauche. Aller dans "edit profile" > SSH keys. Cliquer sur "add new key".
+
+![](images/image17.png){style="width:80%; height:auto;" class="illustration"} 
+
+---
+
+### Créer une clé ssh via Git Gui (4/5)
+
+Coller votre clé fraîchement générée sur Git Gui dans le champ "Key" puis cliquer sur "Add key".
+
+![](images/image18.png){style="width:40%; height:auto;" class="illustration"} 
+
+---
+
+### Créer une clé ssh via Git Gui (5/5)
+
+Aller dans l'onglet "terminal" (à droite de l'onglet "Console") dans Rstudio. 
+
+![](images/image19.png){style="width:50%; height:auto;" class="illustration"} 
+
+Puis entrer la ligne suivante (en remplaçant l'exemple par votre adresse) :
+
+```bash
+git config --global user.email "Prénom.Nom@univ-rennes2.fr"
+```
+
+--- 
+
+### Créer une clé ssh via la console
+
+1. Ouvrir le terminal
+2. `ssh-keygen -t ed25519 -C "email@email.com"`
+3. Faire Entrée
+4. Choisir (ou non) une passphrase
+5. Sur Gitlab, aller dans "SSH Keys"
+6. Cliquer sur "Add new key"
+7. Copier/coller le contenu de la clé dont le fichier termine par .pub
+
+## Forker le template
+:::: {.columns}
+
+::: {.column width=50%;}
+1. Aller sur la page du template sur la forge : <br>
+`https://gitlab.huma-num.fr/ardoise/atelier-site-statique`
+2. Cliquer sur "Fork"
+![](images/6_Fork_CrFork.png){style="width:100%; height:auto;"}  
+:::
+
+::: {.column width=50%;}
+3. Changer le nom du projet
+4. Choisir un "namespace"
+5. Cliquer sur "Fork project"
+![](images/7_Fork_CrFork2.png){style="width:90%; height:auto;" class="illustration"}
+:::
+
+::::
+
+## Partie connexion locale-distante (1/3)
+⚠️cette partie la nécéssite d'avoir "FORK" le projet⚠️
+
+Créer un nouveau projet dans Rstudio : File > New project > Version Control > Git et cliquer sur "Create Project".
+
+![](images/image10.png){style="width:20%; height:auto;"}  
+![](images/image11.png){style="width:20%; height:auto;"}  
+
+---
+
+### Partie connexion locale-distante (2/3)
+
+![](images/image12.png){style="width:50%; height:auto;"}  
+
+NB : Prenez le bon lien SSH !
+
+---
+
+### Partie connexion locale-distante (3/3)
+
+![](images/image13.png){style="width:70%; height:auto;"}  
+
+Le repo va se cloner à l'endroit de votre espace de travail paramétré dans Rstudio. 
+
+
+# Alimentation du site {data-background-gradient="linear-gradient(90deg, #E8721C 0%, #E62B04 50%, #DF2469 100%)"}
+![](images/tirets-blanc.png){style="width:75%; height:auto;" class="tirets"} 
+
+## Site local
+:::: {.columns}
+
+::: {.column width="60%"}
+Le contenu du répertoire en ligne a été importé  
+<br>
+3 éléments sont particulièrement importants :  
+<ul>
+- posts : contenu du site  
+- index.qmd : page d'accueil  
+- _quarto.yml : fichier de configuration  
+</ul>
+
+Nous allons créer une nouvelle page pour notre site et revenir sur ces trois éléments au fur et à mesure.
+:::
+
+::: {.column width="40%"}
+![](images/21_Fork_Files.png){style="width:40%; height:auto;" class="illustration"} 
+:::
+
+::::
+
+## Markdown
+
+::: notes
+OANEZ
+
+Il peut y avoir jusqu'à 5 niveaux de titres
+Citations avec >
+:::
+
+Les fichiers .qmd sont écrits en markdown puis transformés en html. 
+Vous allez donc écrire le contenu de votre site en markdown, la syntaxe de base est la suivante : 
+
+- Niveaux de titre : #  
+`# Titre de niveau 1`  
+`## Titre de niveau 2`
+- Liens : `[Texte du lien](lien)`
+- Images : `![Légende de l'image](lien de l'image)`
+- Retour à la ligne : double espace
+- Tableaux :  
+```
+| Nom première colonne  | Nom deuxième colonne | Nom troisième colonne |
+| :--------------- |:---------------:| -----:|
+| Valeur alignée à gauche  |   Valeur centrée|  Valeur alignée à droite |
+```
+
+---
+
+### Mise en forme de texte
+- liste à puces : `- ` ou `* ` en début de ligne suivi d'une espace  
+- liste numérotée : `1. ` en début de ligne suivi d'une espace  f
+- Gras et italique : encadrement par \* ou \_   
+<ul>
+- Un pour l'italique `*texte en italiques*`  
+- Deux pour le gras `**texte en gras**`  
+- Trois pour les deux `***italique et gras*** _**fonctionne aussi**_`
+</ul>
+- Barré : encadrement par deux \~ `~~barré~~`  
+- Caractère d'échappement : \ `Pour voir l'underscore \_ sans mise en forme`
+
+::: {.aside}
+Vous pouvez trouver de la documentation en ligne. Voir par exemple [Basic Syntax](https://www.markdownguide.org/basic-syntax/)
+:::
+
+::: notes
+Problème des underscores pour l'italique et les *
+:::
+
+
+## Métadonnées des fichiers
+= informations à propos du fichier
+
+- En-tête YAML des fichiers Markdown  
+- Encadrée par `---`  
+- propriété: valeur
+
+![](images/5_DeZero_YAML.png){style="width:70%; height:auto;" class="illustration"} 
+
+
+--- 
+
+### Quelques métadonnées conseillées
+
+:::: {.columns}
+
+::: {.column width="50%"}
+<br>
+Indispensable :  
+<ul>
+- `title:` 'Titre de la page, pas celui du fichier'
+</ul><br>  
+Fortement conseillées :  
+<ul>
+- `date:` yyyy-mm-dd
+- `author:` "nom de l'auteur"
+- `tags:` ["mot-clé"]<br>
+Pour décrire le contenu et naviguer entre les pages
+</ul>
+:::
+
+::: {.column width="50%"}
+<br>
+Utiles :  
+<ul>
+- `categories:` ["catégorie1", "catégorie2"]<br>
+Pour permettre une navigation par catégories
+- `image:` image.jpg<br>
+Pour définir une image de présentation de la page
+- `description:` "description de la page"<br>
+Améliore l'indexation et facilite la compréhension
+</ul>
+:::
+
+::::
+
+## Créer une nouvelle page pour le site
+
+::: notes
+Par convention, on fait un dossier par page, qui prend le nom court de la page sans caractères spéciaux. On mettra dans ce dossier le fichier index.qmd qui correspondra à la page elle-même, ainsi que les autres fichiers utiles à la page. Par exemple les images qu'elle mobilisera.
+:::
+
+Une page correspond à un fichier .qmd qui sera converti en html par Quarto.   
+<br>
+Convention :  
+<ul>
+- Un dossier par page --> /!\\ au nom
+- Page = index.qmd
+- Un dossier pour le contenu (ici "posts")
+</ul>
+![](images/9_Fork_PageDos.png){style="width:15%; height:auto;" class="illustration"} 
+
+--- 
+
+### Création de la page pas à pas
+:::: {.columns}
+
+::: {.column width="60%"}
+<ol>
+1. Aller dans le dossier "posts"
+2. Créer un nouveau dossier "NouvellePage" 
+3. Aller dans le dossier "NouvellePage"
+4. Créer un nouveau fichier "Quarto Document"
+5. Le nommer "index.qmd"
+</ol>
+:::
+
+::: {.column width="40%"}
+![](images/10_Fork_PageFold.png){style="width:30%; height:auto;"}   
+![](images/11_Fork_PageFil.png){style="width:40%; height:auto;"}  
+:::
+::::
+
+---
+
+### Compléter la page
+:::: {.columns}
+
+::: {.column width="60%"}
+<ol>
+5. Modifier les métadonnées <ul>
+- Changer le title
+- Ajouter une date
+- Ajouter un auteur
+- Ajouter des mots-clés </ul>
+6. Ajouter du contenu
+7. Render
+8. Prévisualiser avec "Show in new window" 
+![](images/22_Fork_ShowNW.png){style="width:30%; height:auto;"} 
+</ol>
+:::
+
+::: {.column width="40%"}
+![](images/12_Fork_PageCont.png){style="width:70%; height:auto;"} 
+:::
+::::
+ 
+## Le fichier racine index.qmd
+
+::: notes
+La nouvelle page est déjà listée sur la page d'accueil : c'est grâce à la configuration de cette dernière
+:::
+
+:::: {.columns}
+
+::: {.column width="70%"}
+- Page d'accueil du dossier où il est situé
+- `listing:` permet d'afficher un ensemble de pages au sein de la page
+
+<br>Tester :  
+<ul>
+- changer `contents: posts` en `content: presentation`  
+- changer `filter-ui: false` en `filter-ui: true`  
+- ajouter du contenu au fichier  
+</ul>
+::: 
+
+::: {.column width="30%"}
+![](images/16_Fork_Indexhtml.png){style="width:100%; height:auto;"} 
+:::
+::::
+
+
+::: aside
+Documentation sur :  
+- [le listing de documents dans Quarto](https://quarto.org/docs/websites/website-listings.html)  
+- [le page-layout](https://quarto.org/docs/output-formats/page-layout.html)  
+:::
+
+## Le fichier _quarto.yml
+
+:::: {.columns}
+
+::: {.column width="50%"}
+Fichier de configuration :  
+<ul>
+- métadonnées générales du site (`website:`), 
+- menu (`navbar:`), 
+- choix du thème (`theme:`).
+</ul>
+**/!\\ aux indentations**
+:::
+
+::: {.column width="50%"}
+![](images/13_Fork_QuartoYml.png){style="width:70%; height:auto;" class="illustration"} 
+:::
+::::
+
+---
+
+### Ajouter la nouvelle page au menu :   
+
+- dans `website:` > `navbar:` > `right:`  
+- ajouter un élément de liste : `- `  
+- ajouter le nom de la page : `- index.qmd`  
+- préciser le chemin de la page depuis le fichier _quarto.yml : `posts/NouvellePage/index.qmd`
+- render sur la page d'accueil (index.qmd)
+
+![](images/23_Fork_Menu.png){style="width:30%; height:auto;" class="illustration"} 
+
+---
+
+### Chemin relatif
+
+::: notes
+Pour information, nous venons d'indiquer l'emplacement de la page en utilisant un chemin relatif
+:::
+
+:::: {.columns}
+
+::: {.column width="40%"}
+- `/` : passage d'un dossier à un autre
+- pas d'extension = dossier
+- extension = fichier
+- pour "remonter" : `../` 
+:::
+
+::: {.column width="60%"}
+![](images/14_Fork_Chemin.png){style="width:100%; height:auto;" class="illustration"} 
+<p style="font-size: 16pt">Par exemple, si je voulais afficher ici (chemin depuis la racine : `presentation/presentation.qmd`) une image qui est dans le post "Welcome" (chemin depuis la racine : `posts/welcome/thumbnail.jpg`), j'écrirais : `../posts/welcome/thumbnail.jpg`</p>
+
+:::
+::::
+
+::: aside
+"Racine" = le dossier d'origine du projet
+:::
+
+---
+
+### Ajouter la page au menu sous un autre nom
+
+
+Duppliquer l'élément en deux pour préciser le texte à afficher et le lien auquel renvoie ce texte :   
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+```
+navbar:
+  right:
+    - posts/NouvellePage/index.qmd
+```
+
+devient  
+  
+```
+navbar:
+  right:
+    - text: "Passionnant"
+      href: "posts/NouvellePage/index.qmd"
+```
+:::
+
+::: {.column width="50%"}
+<br>
+![](images/15_Fork_MenuNalt.png){style="width:80%; height:auto;" class="illustration"} 
+:::
+
+::::
+
+::: aside
+N'hésitez pas à parcourir la documentation pour découvrir de nouvelles manières de personnaliser votre site. Par exemple [la page sur la navigation](https://quarto.org/docs/websites/website-navigation.html) ou encore la [page plus globale des options](https://quarto.org/docs/reference/projects/websites.html).
+:::
+
+# Actualisation du site en ligne {data-background-gradient="linear-gradient(90deg, #E8721C 0%, #E62B04 50%, #DF2469 100%)"}
+![](images/tirets-blanc.png){style="width:75%; height:auto;" class="tirets"} 
+
+## Envoyer les modifications sur le site en ligne
+
+::: notes
+- Envoi des modifications locales à gitlab
+- Mettre le site en ligne (pipeline editor)
+- Partie deploy/pages -> paramètres par défaut (bien donner l'accès à tout le monde)
+- Regarder si on peut bien accéder aux sites des autres
+:::
+
+### En utilisant l'interface de RStudio
+:::: {.columns}
+
+::: {.column width="55%"}
+1. Cliquer sur "Version controle"
+2. Cliquer sur "Commit"
+<ul>
+3. Sélectionner toutes les modifications à prendre en compte
+4. Ajouter un commentaire présentant les modifications
+5. Cliquer sur "Commit"
+</ul>
+6. Cliquer sur "Push Branch"
+<ul>
+7. Entrer votre *Pass Phrase* et valider
+</ul>
+8. Close
+:::
+
+::: {.column width="45%"}
+![](images/19_Fork_RStudGit.png){style="width:30%; height:auto;" class="illustration"}  
+![](images/20_Fork_RStudCom.png){style="width:100%; height:auto;" class="illustration"}  
+
+:::
+::::
+---
+
+### En utilisant le terminal
+:::: {.columns}
+
+::: {.column width="65%"}
+1. Ouvrir le terminal au dossier du projet
+<ul>clic droit sur le dossier -> Nouveau terminal au dossier (ou "Ouvrir dans le terminal")</ul>  
+2. Taper `git add .` et entrée  
+<ul>"." est pour "tout" : ajouter toutes les modifications apportées à la liste de celles à prendre en compte</ul>
+3. Taper `git commit -m "commentaire présentant les modifications apportées"` et entrée  
+<ul>On compte soumettre les modifications et on commente cette intention</ul>
+4. Taper `git push` et entrée  
+<ul>Intégration des modifications à la version en ligne</ul>
+5. Taper votre *Pass Phrase* et entrée
+:::
+
+::: {.column width="35%"}
+![](images/17_Fork_TermDos.png){style="width:50%; height:auto;" class="illustration"}  
+![](images/18_Fork_TermGit.png){style="width:90%; height:auto;" class="illustration"} 
+:::
+::::
+
+---
+
+## Vérification du site en ligne
+
+1. Aller sur votre répertoire sur la forge
+2. Regarder si un commit est apparu dans l'historique  
+
+![](images/24_Fork_Verif.png){style="width:40%; height:auto;" class="illustration"}   
+
+--- 
+
+### Vérification des paramètres du répertoire  
+:::: {.columns}
+
+::: {.column width="40%"}
+3. Settings > General > Visibility, project features, permissions
+
+<ul> 
+- Project visibility : Public   
+- Pages : Everyone With Access  
+</ul>
+
+![](images/25_Fork_General_Visibility.png){style="width:60%; height:auto;"}   
+![](images/26_Fork_General_Page.png){style="width:60%; height:auto;"}  
+:::
+
+::: {.column width="60%"}
+4. Récupérer l'url du site
+
+<ul>
+- Deploy > Pages  
+Use unique domain : décocher pour une URL plus propre mais unique au dossier
+- À droite sur la page du répertoire : GitLab Pages
+</ul>
+
+![](images/27_Fork_Pages.png){style="width:40%; height:auto;"} ![](images/28_Fork_GitLabPages.png){style="width:20%; height:auto;"}
+:::
+
+::::
+
+## Séparer sa branche du template d'origine
+
+:::: {.columns}
+
+::: {.column width="40%"}
+1. Aller sur la forge
+2. Dans les paramètres du projet  
+Settings > General > Advanced
+3. "Remove fork relationship"
+4. Écrire le texte de confirmation -> Confirm
+:::
+
+::: {.column width="60%"}
+![](images/29_Fork_GeneralAdvanced.png){style="width:60%; height:auto;" class="illustration"}   
+![](images/30_Fork_Remove.png){style="width:60%; height:auto;" class="illustration"}   
+
+:::
+
+::::
+
+
+# Merci ! {data-background-gradient="linear-gradient(90deg, #E8721C 0%, #E62B04 50%, #DF2469 100%)"}
+![](images/tirets-blanc.png){style="width:75%; height:auto;" class="tirets"} 
+

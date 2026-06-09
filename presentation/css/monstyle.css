@@ -1,0 +1,98 @@
+/*-- scss:defaults --*/
+
+.red { color: red; }
+
+
+.blockquote {
+    font-size: 32px !important;
+    margin-left: 100px !important;
+    font-style: italic !important;
+    color: #10ae9b !important;
+}
+
+.center {
+    text-align: center;
+}
+
+.reference {
+  font-size: 20px !important;
+}
+
+.reveal h1 {
+  /*background-color: #272a36; /* Red background */
+  padding: 0em 0em;       /* Optional: Add padding */
+  border-radius: 0px;       /* Optional: Rounded corners */  /* Ensures background wraps text only */
+}
+
+.reveal .quarto-title-author {
+  background-color: #272a36; /* Green background */
+}
+
+.reveal .quarto-title-date {
+  background-color: #272a36 !important;
+  padding: 0em 0em;
+  border-radius: 0px; 
+}
+
+
+
+
+
+/* POLICE */
+
+/* Police League Spartan */
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&display=swap');
+
+.reveal {
+  --r-main-font: 'League Spartan', sans-serif !important;
+  --r-heading-font: 'League Spartan', sans-serif !important;
+}
+
+
+/* TAILLE */
+
+/* Variation de taille selon l'indentation --> PROBLÈME : LE PREMIER NIVEAU GROSSIT QUAND LISTES IMBRIQUÉES. Probablement parce que dans ce cas là il y a un size de déterminé, et pas dans l'autre. */
+
+.reveal ul ul {
+  font-size: 0.8em;
+}
+
+.reveal ul ul ul {
+  font-size: 0.6em;
+}
+
+
+/* Coloration */
+
+.reveal h1, section[class*=level1], section[id=title-slide] {
+  color: #ffffff !important;
+}
+
+.reveal h2, h3, strong, slide-number, ::marker {
+  color:#E62B04 !important;
+}
+
+.reveal a {
+  color: #df2469 !important;
+}
+
+.reveal code {
+  color: #E8721C !important; /*Normalement couleur des exemples, à voir si ça passe avec code */
+}
+
+
+
+
+
+/* AGENCEMENT GLOBAL */
+
+.reveal .slides section {
+  background-size: "100%" !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+.center {
+    text-align: center;
+}
+
