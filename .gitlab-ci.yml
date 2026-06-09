@@ -9,4 +9,4 @@ pages:
     paths:
       - public/  #sert le contenu du dossier public qui contient l'artefact (=le site) à partir de l'URL par défaut 
   only:
-    - main #ce script ne s'appliquera qu'à la branche principale (par défaut `main`)
+    - main #ce script ne s'appliquera qu'à la branche principale (par défaut `main`) blablabla
